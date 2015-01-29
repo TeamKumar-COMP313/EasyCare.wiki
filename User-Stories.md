@@ -39,5 +39,24 @@ Depends on user story 1
 Estimation is 6.5 points
 
 
-####User Story 3:
+####User Story 3:Patient Home
+#####User Story:
+Here user login's as a  patient and can view multiple buttons such as Send Emergency Alerts,Watch Media,Insert Daily Information,Send Current Location.
+
+#####Tasks:
+Designing UI-0.5 point
+
+Adding a Send Emergency Alert button and redirecting to its activity - 1 point
+
+Adding a Watch Media button and redirecting to its activity - 1 point
+
+Adding Insert daily Information button and redirecting to its activity - 1 point
+
+Adding Send Current Location button and redirecting to its activity - 1 point
+
+#####Dependency:
+Depends on User Story 1
+
+#####Estimation:
+Estimation is 4.5 points. 
 
