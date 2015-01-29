@@ -85,3 +85,19 @@ Depended on User Story 3
 #####Estimation:
 Estimation is 5.5 points.
 
+####User Story 5- Login Page
+#####User Story:
+This is the page where the user can either login as Patient or Nurse.The page consists of User Login, Password and Login button.
+
+#####Tasks:
+Designing UI - 0.5 point
+Adding User Login Text Field - 1 point
+Adding Password Text Field - 1 point
+Adding Login Button - 1 point
+Write logic to navigate from Login Page to next page - 1 point
+
+#####Dependency:
+Depended on User Story 1 
+
+#####Estimation:
+Estimation is about 4.5 points.
