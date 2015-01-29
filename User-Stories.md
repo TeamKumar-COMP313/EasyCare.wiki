@@ -91,9 +91,13 @@ This is the page where the user can either login as Patient or Nurse.The page co
 
 #####Tasks:
 Designing UI - 0.5 point
+
 Adding User Login Text Field - 1 point
+
 Adding Password Text Field - 1 point
+
 Adding Login Button - 1 point
+
 Write logic to navigate from Login Page to next page - 1 point
 
 #####Dependency:
