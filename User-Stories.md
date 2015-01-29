@@ -69,9 +69,13 @@ In this page the patient can fill his daily status of his health such as Tempera
 #####Tasks:
 Designing UI - 0.5 point
 Adding Temperature Text field and the radio buttons - 1 point
+
 Adding Heart Rate text field and the radio buttons - 1 point
+
 Adding Blood Pressure text field and the radio buttons - 1 point.
+
 Adding Repository Rate text filed and the radio buttons - 1 point
+
 Adding Get Advice button - 1 point
 
 #####Dependency:
