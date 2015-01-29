@@ -7,6 +7,7 @@ User will enter main page
 In the main page the user finds two buttons login and register.On clicking the button the user will be redirected to their respected page.
 #####Task:
 Designing UI-0.5 point
+
 Adding 2 buttons-1 point
 #####Dependency:
 Not depended on any user story
@@ -39,7 +40,7 @@ Depends on user story 1
 Estimation is 6.5 points
 
 
-####User Story 3:Patient Home
+####User Story 3-Patient Home
 #####User Story:
 Here user login's as a  patient and can view multiple buttons such as Send Emergency Alerts,Watch Media,Insert Daily Information,Send Current Location.
 
