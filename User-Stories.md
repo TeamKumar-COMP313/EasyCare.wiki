@@ -1,0 +1,43 @@
+##App Name - Easy Care
+
+####User Story 1-Main Page
+#####User Story:
+User will enter main page
+#####Description:
+In the main page the user finds two buttons login and register.On clicking the button the user will be redirected to their respected page.
+#####Task:
+Designing UI-0.5 point
+Adding 2 buttons-1 point
+#####Dependency:
+Not depended on any user story
+#####Estimation
+Estimation is 1.5 points
+
+
+####User Story 2-Register
+#####User Story:
+In this page the user has to fill different fields such as signing up as Nurse or patient,name,user name,password and finally conform password.At the button of the page there will be a register button.
+#####Task:
+Designing UI-0.5 point
+
+Adding radio buttons to select either a patient or a nurse-1 point
+
+Adding text field to enter Name-1 point
+
+Adding text field to enter User Name-1 point
+
+Adding text field to enter Password-1 point
+
+Adding text field to enter Conform Password-1 point
+
+Adding Register button-1 point  
+
+#####Dependency:
+Depends on user story 1
+
+#####Estimation:
+Estimation is 6.5 points
+
+
+####User Story 3:
+
