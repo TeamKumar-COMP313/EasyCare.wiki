@@ -14,7 +14,7 @@ Adding register button - 1 point
 #####Dependency:
 Not depended on any user story
 #####Estimation
-Estimation is 1.5 points
+Estimation is 2.5 points
 
 
 ####User Story 2-Register
