@@ -8,7 +8,9 @@ In the main page the user finds two buttons login and register.On clicking the b
 #####Task:
 Designing UI-0.5 point
 
-Adding 2 buttons-1 point
+Adding Login button - 1 point
+
+Adding register button - 1 point
 #####Dependency:
 Not depended on any user story
 #####Estimation
