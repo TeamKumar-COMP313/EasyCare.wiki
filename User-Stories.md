@@ -61,3 +61,22 @@ Depends on User Story 1
 #####Estimation:
 Estimation is 4.5 points. 
 
+
+####User Story 4-Patient Checklist
+#####User Story:
+In this page the patient can fill his daily status of his health such as Temperature,Heart Rate,Blood Pressure,Repository Rate buy selecting either of High,Medium,Low radio buttons and a button on the bottom of the page where he will be able to send this information to Nurse.
+
+#####Tasks:
+Designing UI - 0.5 point
+Adding Temperature Text field and the radio buttons - 1 point
+Adding Heart Rate text field and the radio buttons - 1 point
+Adding Blood Pressure text field and the radio buttons - 1 point.
+Adding Repository Rate text filed and the radio buttons - 1 point
+Adding Get Advice button - 1 point
+
+#####Dependency:
+Depended on User Story 3
+
+#####Estimation:
+Estimation is 5.5 points.
+
