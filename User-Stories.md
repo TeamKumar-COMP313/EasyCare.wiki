@@ -114,8 +114,11 @@ In this page the nurse can choose between three buttons Add new patient record, 
 
 #####Tasks:
 Designing UI - 0.5 point
+
 Adding Add patient record button - 1 point
+
 Adding Previous Records button - 1 point
+
 Adding send Motivational Message - 1 point
 
 #####Dependency:
@@ -130,11 +133,17 @@ In this page the nurse can add a patients information like Temperature,Heart Rat
 
 #####Tasks:
 Creating UI - 0.5 point
+
 Adding a Temperature text field and its empty text field - 1 point
+
 Adding a Heart Rate text field and its empty text field - 1 point
+
 Adding a Blood Pressure text field and its empty text field - 1 point
+
 Adding a Respiratory Rate text field and its empty text field - 1 point
+
 Adding Add Record button - 1 point
+
 Adding Send Information via Email button - 1 point
 
 #####Dependency:
