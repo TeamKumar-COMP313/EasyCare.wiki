@@ -107,3 +107,19 @@ Depended on User Story 1
 
 #####Estimation:
 Estimation is about 4.5 points.
+
+####User Story 6- Nurse Home
+#####User Story:
+In this page the nurse can choose between three buttons Add new patient record, Previous records, Send Motivational message.
+
+#####Tasks:
+Designing UI - 0.5 point
+Adding Add patient record button - 1 point
+Adding Previous Records button - 1 point
+Adding send Motivational Message - 1 point
+
+#####Dependency:
+Depended on User Story 5
+
+#####Estimation:
+Estimation is about 3.5 points.
