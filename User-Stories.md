@@ -6,7 +6,7 @@ User will enter main page
 #####Description:
 In the main page the user finds two buttons login and register.On clicking the button the user will be redirected to their respected page.
 #####Task:
-Designing UI-0.5 point
+Designing UI-0.5 point #1
 
 Adding Login button - 1 point
 
