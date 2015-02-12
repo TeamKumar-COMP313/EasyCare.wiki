@@ -8,9 +8,9 @@ In the main page the user finds two buttons login and register.On clicking the b
 #####Task:
 Designing UI-0.5 point #1
 
-Adding Login button - 1 point
+Adding Login button - 1 point #2
 
-Adding register button - 1 point
+Adding register button - 1 point #3
 #####Dependency:
 Not depended on any user story
 #####Estimation
@@ -21,19 +21,19 @@ Estimation is 2.5 points
 #####User Story:
 In this page the user has to fill different fields such as signing up as Nurse or patient,name,user name,password and finally conform password.At the button of the page there will be a register button.
 #####Task:
-Designing UI-0.5 point
+Designing UI-0.5 point #4
 
-Adding radio buttons to select either a patient or a nurse-1 point
+Adding radio buttons to select either a patient or a nurse-1 point #5
 
-Adding text field to enter Name-1 point
+Adding text field to enter Name-1 point #6
 
-Adding text field to enter User Name-1 point
+Adding text field to enter User Name-1 point #7
 
-Adding text field to enter Password-1 point
+Adding text field to enter Password-1 point #8
 
-Adding text field to enter Conform Password-1 point
+Adding text field to enter Conform Password-1 point #9
 
-Adding Register button-1 point  
+Adding Register button-1 point  #10
 
 #####Dependency:
 Depends on user story 1
