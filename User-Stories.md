@@ -72,6 +72,8 @@ Creating a Patient Checklist table in the database - 2 points
 
 Creating a method for adding Patient's entered information into database- 3 points
 
+Creating a method to advice on selected buttons - 3 points
+
 #####Dependency:
 Depended on User Story 3
 
