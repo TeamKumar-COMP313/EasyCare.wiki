@@ -157,4 +157,6 @@ Creating a method to save all the information in the database- 3 points
 This user story  is depended on user story 7
 
 #####Estimation:
-Estimation is about 7 points 
+Estimation is about 8 points 
+
+####User Story 9:
