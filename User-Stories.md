@@ -138,4 +138,23 @@ Depended on user story 6
 
 #####Estimation:
 Estimation is about 8 points.
- 
+
+####User Story 8- Previous records
+#####User Story:
+As a nurse i must be able to view all the previous data which i entered.
+#####Description:
+This is the page where the nurse who entered the data in will be able to see all the records of their entered patients information.
+#####Tasks:
+Creating UI of the page - 1 point
+
+Creating a table in the database for previous records - 2 points
+
+Creating a method to fetch all the data entered - 2  points
+
+Creating a method to save all the information in the database- 3 points
+
+#####Dependency:
+This user story  is depended on user story 7
+
+#####Estimation:
+Estimation is about 7 points 
