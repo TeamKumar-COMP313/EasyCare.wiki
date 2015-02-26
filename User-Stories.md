@@ -179,3 +179,45 @@ This user story is depended on 3
 
 #####Estimation:
 Estimation is about 8 points.
+
+####User Story 10 - Watch Media
+#####User Story:
+As a patient I must be able to able to watch media.
+#####Description:
+In this page the patient will have media such as video which he will be able to watch.
+
+#####Tasks:
+
+Creating a UI for watch media page -1 point
+
+Creating a table in the database to store media - 2 points
+
+Creating a method to watch the stored media - 3 points
+
+#####Estimation:
+Estimation is about 6 points.
+
+#####Dependency:
+It is dependent on user story 3.
+
+
+####User Story 11 - Emergency Alert 
+#####User Story:
+As a patient i must be able to send Emergency Alerts.
+#####Description:
+In this page the patient can send SMS alerts to any contact from his phone.
+
+#####Tasks:
+
+Creating a UI for Emergency Alerts page -1 point
+
+Creating a method to access contacts in phone - 2 points
+
+Creating a method to send that alert to that contact - 2 points
+
+#####Estimation:
+Estimation is about 5 points.
+
+#####Dependency:
+It is dependent on user story 3
+
