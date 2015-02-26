@@ -159,4 +159,23 @@ This user story  is depended on user story 7
 #####Estimation:
 Estimation is about 8 points 
 
-####User Story 9:
+####User Story 9: Patient add info
+#####User Story:
+As a patient i can be able to enter daily information and send that information via SMS.
+#####Description:
+This is the page where patient can be able to write all his daily information such as heart rate, respiratory rate, BP etc. and can be able to send the information all the information via SMS to anyone.
+
+#####Tasks:
+Creating UI for the page - 1 point
+
+Creating a table in the database for previous records - 2 points
+
+Creating a method to save all the information in the database- 3 points
+
+Creating a method to send all the enter information via SMS - 2 points
+
+#####Dependency:
+This user story is depended on 3
+
+#####Estimation:
+Estimation is about 8 points.
