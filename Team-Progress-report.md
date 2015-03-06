@@ -1,1 +1,0 @@
-[BurnDownChart](https://docs.google.com/spreadsheets/d/1TVVt-P3nnUgDzO1gktYlBDVl-ZJ-eDwxGIgCyqCFzuU/edit)
